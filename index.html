@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sudoku Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <h1>Let's Play Sudoku</h1>
+  </div>
+
+  <div class="stats">
+    <span>Time: <span id="timer">00:00</span></span>
+    <span>Errors: <span id="errors">0</span></span>
+  </div>
+
+  <div class="game-container">
+    <div class="controls">
+      <button onclick="newGame('easy')">New Easy</button>
+      <button onclick="newGame('medium')">New Medium</button>
+      <button onclick="solve()">Solve</button>
+      <button onclick="clearErrors()">Clear</button>
+      <button onclick="checkWin()">Check</button>
+      <button id="pauseBtn" onclick="togglePause()">Pause</button>
+      <button id="togglePadBtn" onclick="toggleNumberPad()">Hide Pad</button>
+    </div>
+
+    <div class="grid" id="grid"></div>
+
+    <div class="numbers" id="numbers"></div>
+  </div>
+
+  <footer class="footer">
+    <p>• Developed By @Suman Pal </p>
+    <p>• Open index.html to play • To Use On Phone: “Add to Home Screen” in browser</p>
+  </footer>
+
+  <script src="logic.js"></script>
+</body>
+</html>
